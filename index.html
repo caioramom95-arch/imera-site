@@ -1,0 +1,1067 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imera Soluções em Refrigeração | Refrigeração para baú de caminhão em Campinas-SP</title>
+<meta name="description" content="Instalação, manutenção preventiva e corretiva, peças e assistência técnica em refrigeração para transporte. Representante Frigo King, Rodofrio e Thermostar em Campinas-SP desde 2008.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HVACBusiness","name":"Imera Soluções em Refrigeração","url":"https://www.imerarefrigeracao.com.br/","logo":"https://www.imerarefrigeracao.com.br/assets/logo.png","telephone":"+55-19-3245-2389","email":"contato@imerarefrigeracao.com.br","foundingDate":"2008","address":{"@type":"PostalAddress","streetAddress":"R. Saúde Azar Bittar, 45 - Parque Via Norte","addressLocality":"Campinas","addressRegion":"SP","postalCode":"13065-082","addressCountry":"BR"},"openingHours":"Mo-Fr 07:30-17:30","sameAs":["https://www.instagram.com/imerarefrigeracao/","https://www.facebook.com/imerarefrigeracao"]}
+</script>
+<style>
+:root{
+  --green:#6B8163; --green-d:#55684f;
+  --ice:#60BFF3; --ice-l:#d9f1fd; --ice-xl:#f2faff;
+  --navy:#0b1824; --navy-2:#122435; --ink:#1d2a35; --muted:#5d6b78;
+  --hot:#ff6a2b; --hot-2:#ffb03a;
+  --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html,body{overflow-x:hidden}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+body.intro-on{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:Montserrat,sans-serif;line-height:1.15;letter-spacing:-.01em}
+.wrap{width:min(1180px,92%);margin:auto}
+.eyebrow{font-family:Montserrat;font-weight:700;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--green)}
+.eyebrow.ice{color:var(--ice)}
+.btn{display:inline-flex;align-items:center;gap:.6em;font-family:Montserrat;font-weight:700;font-size:.92rem;padding:.95em 1.6em;border-radius:999px;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-ice{background:var(--ice);color:var(--navy);box-shadow:0 10px 30px -10px rgba(96,191,243,.8)}
+.btn-green{background:var(--green);color:#fff;box-shadow:0 10px 30px -12px rgba(107,129,99,.9)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{border-color:#fff}
+section{padding:110px 0}
+
+/* ============ INTRO ============ */
+#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(ellipse at 70% 20%,#3a1d12 0%,#160d0a 45%,#07090c 100%);display:flex;align-items:center;justify-content:center;overflow:hidden;transition:opacity .9s ease,visibility .9s}
+#intro.cool{background:radial-gradient(ellipse at 70% 20%,#143a55 0%,#0a1a28 50%,#05090d 100%)}
+#intro.done{opacity:0;visibility:hidden}
+#intro .bgfade{position:absolute;inset:0;background:radial-gradient(ellipse at 70% 20%,#143a55 0%,#0a1a28 50%,#05090d 100%);opacity:0;transition:opacity 2.4s ease}
+#intro.cool .bgfade{opacity:1}
+#scene{position:relative;width:min(1200px,100vw);aspect-ratio:2/1;max-height:100vh}
+#scene svg{width:100%;height:100%;overflow:visible}
+.skip{position:absolute;right:24px;bottom:24px;z-index:5;background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.25);font:600 .8rem Montserrat;letter-spacing:.12em;text-transform:uppercase;padding:.7em 1.2em;border-radius:999px;cursor:pointer}
+.skip:hover{background:rgba(255,255,255,.18)}
+.caption{position:absolute;left:0;right:0;bottom:8%;text-align:center;color:#fff;font-family:Montserrat;font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:clamp(.7rem,1.4vw,1rem);z-index:3}
+.caption span{display:inline-block;transition:opacity .5s,transform .5s}
+.caption .c2{position:absolute;left:0;right:0;opacity:0;transform:translateY(10px);color:var(--ice)}
+#intro.cool .caption .c1{opacity:0;transform:translateY(-10px)}
+#intro.cool .caption .c2{opacity:1;transform:none}
+
+/* road / motion */
+.road-dash{animation:roadmove .5s linear infinite}
+@keyframes roadmove{to{transform:translateX(-120px)}}
+.skyline{animation:sky 14s linear infinite}
+@keyframes sky{to{transform:translateX(-600px)}}
+.wheel{transform-box:fill-box;transform-origin:center;animation:spin .45s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.truck{animation:bob .35s ease-in-out infinite alternate}
+@keyframes bob{to{transform:translateY(1.5px)}}
+.fan{transform-box:fill-box;transform-origin:center;animation:spin .25s linear infinite}
+
+/* hot air into the unit */
+.hot path{fill:none;stroke-linecap:round;stroke-dasharray:70 45;animation:flowL .9s linear infinite;filter:drop-shadow(0 0 6px rgba(255,120,40,.8))}
+.hot circle{animation:dotL 1.2s linear infinite}
+@keyframes dotL{from{transform:translateX(0);opacity:0}20%{opacity:1}to{transform:translateX(-300px);opacity:0}}
+@keyframes flowL{from{stroke-dashoffset:0}to{stroke-dashoffset:-230}}
+.hot{opacity:0;transition:opacity .8s}
+.s-hot .hot{opacity:1}
+.s-cold .hot{opacity:.25}
+
+/* cold inside the box */
+.cold-fill{transform-box:fill-box;transform-origin:right center;transform:scaleX(0);transition:transform 2.6s cubic-bezier(.6,.05,.3,1)}
+.s-cold .cold-fill{transform:scaleX(1)}
+.cold-air path{fill:none;stroke-linecap:round;stroke-dasharray:90 60;animation:flowL 1.3s linear infinite;filter:drop-shadow(0 0 4px rgba(255,255,255,.9))}
+.cold-air{opacity:0;transition:opacity 1s .4s}
+.s-cold .cold-air{opacity:1}
+.flake{opacity:0;transform-box:fill-box;transform-origin:center}
+.s-cold .flake{animation:flake 3s ease-in-out infinite}
+@keyframes flake{0%{opacity:0;transform:translateY(-10px) rotate(0)}30%{opacity:.9}100%{opacity:0;transform:translateY(40px) rotate(120deg)}}
+.heat-glow{transition:opacity 2s}
+.s-cold .heat-glow{opacity:0}
+.display-led{transition:fill .6s}
+
+/* frost + logo reveal */
+#frost{position:absolute;inset:0;z-index:4;pointer-events:none;background:radial-gradient(circle at var(--fx,70%) var(--fy,35%),#fff 0%,#eef8ff 40%,#d9f1fd 100%);clip-path:circle(0% at var(--fx,70%) var(--fy,35%));transition:clip-path 1.1s cubic-bezier(.7,0,.3,1)}
+#intro.frost #frost{clip-path:circle(150% at var(--fx,70%) var(--fy,35%))}
+#introLogo{position:absolute;z-index:6;top:50%;left:50%;transform:translate(-50%,-50%) scale(.85);opacity:0;transition:opacity .8s .5s,transform 1.2s .5s cubic-bezier(.2,.8,.2,1);text-align:center}
+#intro.frost #introLogo{opacity:1;transform:translate(-50%,-50%) scale(1)}
+#introLogo img{width:min(380px,64vw);margin:auto}
+#introLogo p{margin-top:14px;font:600 .8rem Montserrat;letter-spacing:.3em;text-transform:uppercase;color:var(--green)}
+#intro.frost .skip{color:var(--navy);border-color:rgba(11,24,36,.25);z-index:7}
+
+/* ============ HEADER ============ */
+.topbar{background:var(--navy);color:#c9d6e0;font-size:.8rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}
+.topbar a:hover{color:var(--ice)}
+.topbar .ti{display:flex;gap:22px;flex-wrap:wrap}
+header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid #e8eef3}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+header.nav img{height:52px;width:auto}
+header.nav nav{display:flex;gap:28px;align-items:center;font-family:Montserrat;font-weight:600;font-size:.9rem}
+header.nav nav a:not(.btn){position:relative}
+header.nav nav a:not(.btn)::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--ice);transition:width .25s}
+header.nav nav a:not(.btn):hover::after{width:100%}
+.burger{display:none;background:none;border:0;cursor:pointer;width:42px;height:42px}
+header.nav nav a.nav-tab{display:inline-flex;align-items:center;gap:8px;padding:.6em 1.15em;border-radius:999px;background:#f2faff;border:1.5px solid #bfe2f6;color:#1a7fb5;margin-left:6px;transition:background .2s,color .2s,border-color .2s}
+header.nav nav a.nav-tab::after{display:none}
+header.nav nav a.nav-tab svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+header.nav nav a.nav-tab:hover,header.nav nav a.nav-tab[aria-current]{background:#1a7fb5;border-color:#1a7fb5;color:#fff}
+@media (max-width:1180px) and (min-width:961px){header.nav nav{gap:18px;font-size:.84rem}}
+@media (max-width:960px){header.nav nav a.nav-tab{margin-left:0}}
+.burger span{display:block;height:2px;background:var(--navy);margin:6px 8px;border-radius:2px}
+
+/* ============ HERO ============ */
+.hero{position:relative;min-height:min(calc(100vh - 116px),860px);display:flex;align-items:center;color:#fff;overflow:hidden;padding:120px 0 140px}
+.hero::before{content:"";position:absolute;inset:0;background:url(assets/hero-caminhoes.jpg) center/cover;filter:grayscale(1);transform:scale(1.05)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(7,16,25,.96) 0%,rgba(9,28,44,.86) 45%,rgba(14,60,92,.45) 100%)}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{font-size:clamp(2.3rem,5.4vw,4.4rem);font-weight:800;max-width:15ch;margin:18px 0 22px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--hot-2),var(--hot) 30%,var(--ice) 70%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:1.12rem;color:#c9d8e4;max-width:54ch;font-weight:300}
+.hero .ctas{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+.hero-stats{display:flex;gap:46px;margin-top:64px;flex-wrap:wrap}
+.hero-stats b{display:block;font:800 2.1rem Montserrat;color:var(--ice)}
+.hero-stats span{font-size:.85rem;color:#a9bccb}
+.snow{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero .wave{position:absolute;bottom:-1px;left:0;width:100%;z-index:2}
+
+.hours{font-size:.85rem;color:var(--muted);margin-top:4px}
+.socials{display:flex;gap:10px;margin-top:18px}
+.socials a{width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.08);display:grid;place-items:center;color:#fff;transition:background .2s}
+.socials a:hover{background:var(--ice);color:var(--navy)}
+.socials svg{width:20px;height:20px}
+/* ============ SOBRE ============ */
+.about .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
+.about h2{font-size:clamp(1.9rem,3.4vw,2.8rem);margin:12px 0 22px}
+.about p{color:var(--muted);margin-bottom:16px}
+.about .media{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/3.4;background:var(--ice-xl)}
+.about .media img{width:100%;height:100%;object-fit:cover}
+.about .badge{position:absolute;left:22px;bottom:22px;background:#fff;border-radius:16px;padding:16px 22px;box-shadow:0 20px 40px -20px rgba(0,0,0,.35)}
+.about .badge b{font:800 1.9rem Montserrat;color:var(--green);display:block;line-height:1}
+.about .badge span{font-size:.8rem;color:var(--muted)}
+.checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;margin:24px 0 30px}
+.checks li{display:flex;gap:10px;align-items:flex-start;font-size:.93rem;font-weight:500}
+.checks li::before{content:"";flex:0 0 20px;height:20px;margin-top:2px;border-radius:50%;background:var(--ice-l) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%231a7fb5' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+
+/* ============ SERVIÇOS ============ */
+.services{background:var(--ice-xl);position:relative}
+.head{text-align:center;max-width:680px;margin:0 auto 60px}
+.head h2{font-size:clamp(1.9rem,3.4vw,2.8rem);margin:12px 0 14px}
+.head p{color:var(--muted)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.svc{background:#fff;border-radius:var(--radius);padding:34px 30px;border:1px solid #e3eef6;transition:transform .3s,box-shadow .3s,border-color .3s;position:relative;overflow:hidden}
+.svc::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--hot),var(--ice));transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.svc:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(18,60,90,.45);border-color:transparent}
+.svc:hover::after{transform:scaleX(1)}
+.svc .ic{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,var(--ice-l),#fff);color:#1a7fb5;margin-bottom:22px}
+.svc .ic svg{width:30px;height:30px}
+.svc h3{font-size:1.2rem;margin-bottom:10px}
+.svc p{font-size:.93rem;color:var(--muted)}
+
+/* ============ BANNER FRIO ============ */
+.solution{background:var(--navy);color:#fff;padding:0;overflow:hidden}
+.solution .wrap{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding:90px 0}
+.solution h2{font-size:clamp(1.9rem,3.4vw,2.7rem);margin:14px 0 18px}
+.solution p{color:#b5c6d3;margin-bottom:30px}
+.solution .unit-card{background:radial-gradient(circle at 50% 40%,#fff 0%,#e8f6ff 60%,#cfeaf9 100%);border-radius:28px;padding:30px;position:relative}
+.solution .unit-card img{border-radius:12px;mix-blend-mode:multiply}
+.temp-pill{position:absolute;top:-18px;right:24px;background:var(--navy-2);border:1px solid #2a4660;border-radius:999px;padding:10px 18px;font:700 1.1rem Montserrat;color:var(--ice);display:flex;align-items:center;gap:8px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.temp-pill i{width:9px;height:9px;border-radius:50%;background:#3ee08a;box-shadow:0 0 10px #3ee08a}
+
+/* ============ EQUIPAMENTOS ============ */
+.tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:40px}
+.tab{font:700 .88rem Montserrat;padding:.75em 1.4em;border-radius:999px;border:1.5px solid #d6e3ec;background:#fff;cursor:pointer;color:var(--ink);transition:.2s}
+.tab.on,.tab:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+.brand-panel{display:none;grid-template-columns:1fr 1.1fr;gap:50px;align-items:center;background:var(--ice-xl);border-radius:28px;padding:50px}
+.brand-panel.on{display:grid;animation:fadeUp .5s}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}}
+.brand-panel .logo-b{height:84px;width:auto;margin-bottom:20px;object-fit:contain;object-position:left;filter:grayscale(1) contrast(1.3)}
+.brand-panel h3{font-size:1.7rem;margin-bottom:14px}
+.brand-panel p{color:var(--muted);margin-bottom:18px}
+.tagrep{display:inline-block;font:700 .72rem Montserrat;letter-spacing:.12em;text-transform:uppercase;padding:.45em 1em;border-radius:999px;background:var(--green);color:#fff;margin-bottom:16px}
+.tagrep.alt{background:#dfe8ef;color:var(--navy)}
+.models{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.models span{font-size:.8rem;font-weight:500;background:#fff;border:1px solid #dbe7ef;border-radius:8px;padding:.35em .8em}
+.brand-panel .pic{background:#fff;border-radius:20px;aspect-ratio:16/10;overflow:hidden;position:relative}
+.brand-panel .pic img{position:absolute;top:22px;left:22px;width:calc(100% - 44px);height:calc(100% - 56px);object-fit:contain;transition:opacity .25s,transform .35s}
+.brand-panel .pic img.out{opacity:0;transform:scale(.97)}
+.vref{position:absolute;left:14px;bottom:10px;font-size:.68rem;color:#8a98a5}
+.vcap{display:flex;flex-direction:column;gap:2px;margin:14px 4px 12px}
+.vcap b{font:700 1.05rem Montserrat;color:var(--ink)}
+.vcap span{font-size:.88rem;color:var(--muted)}
+.mlist{display:flex;flex-wrap:wrap;gap:8px}
+.mlist small{flex-basis:100%;font-size:.75rem;color:var(--muted);font-weight:500;margin-bottom:2px}
+.mbtn{font:600 .82rem Poppins,sans-serif;background:#fff;border:1.5px solid #d6e3ec;border-radius:10px;padding:.5em .95em;cursor:pointer;color:var(--ink);transition:.2s}
+.mbtn:hover{border-color:var(--ice);color:#1a7fb5}
+.mbtn.on{background:var(--ice);border-color:var(--ice);color:#fff;box-shadow:0 6px 16px rgba(96,191,243,.35)}
+.mbtn:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+.brand-panel .logo-b{max-width:240px}
+.vsmall .pic img{object-fit:scale-down}
+.consult{background:#fff;border-radius:20px;padding:40px 34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px}
+.consult svg{width:46px;height:46px;color:var(--ice)}
+.consult b{font:700 1.15rem Montserrat;color:var(--ink)}
+.consult p{color:var(--muted);margin:0 0 8px;max-width:34ch}
+.marquee img.wide{height:38px}
+
+/* ============ NOVIDADES ============ */
+.news{background:linear-gradient(180deg,var(--navy) 0%,#0e2233 100%);color:#fff;position:relative;overflow:hidden}
+.news .head p{color:#a9bccb}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.nc{background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;transition:transform .3s,border-color .3s}
+.nc:hover{transform:translateY(-6px);border-color:rgba(96,191,243,.5)}
+.nc .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.nc .brand{font:700 .75rem Montserrat;letter-spacing:.16em;text-transform:uppercase;color:#a9bccb}
+.nc .new{font:800 .68rem Montserrat;letter-spacing:.14em;text-transform:uppercase;background:var(--ice);color:var(--navy);padding:.35em .8em;border-radius:999px}
+.nc .new.e{background:#3ee08a}
+.nc .ill{aspect-ratio:16/10;border-radius:14px;overflow:hidden;margin-bottom:20px;background:#0c1c2a}
+.nc .ill img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.nc:hover .ill img{transform:scale(1.05)}
+.nc h3{font-size:1.3rem;margin-bottom:8px}
+.nc .use{font-size:.85rem;color:var(--ice);font-weight:500;margin-bottom:12px}
+.nc ul{list-style:none;font-size:.88rem;color:#c3d2dd;display:grid;gap:6px;margin-bottom:18px}
+.nc ul li{padding-left:18px;position:relative}
+.nc ul li::before{content:"❄";position:absolute;left:0;color:var(--ice);font-size:.7rem;top:3px}
+.nc .when{margin-top:auto;font-size:.75rem;color:#7f95a6;border-top:1px solid rgba(255,255,255,.08);padding-top:12px}
+.news .note{text-align:center;color:#7f95a6;font-size:.8rem;margin-top:34px}
+.news .cta{text-align:center;margin-top:30px}
+
+/* ============ MARCAS ============ */
+.brands{padding:70px 0;border-bottom:1px solid #edf2f6}
+.brands .eyebrow{text-align:center;display:block;margin-bottom:14px;color:var(--muted)}
+.brands-strip{padding:40px 0 50px}
+.brands-head{text-align:center;max-width:720px;margin:0 auto 40px}
+.brands-head h2{margin-bottom:12px}
+.brands-head p{color:var(--muted)}
+.marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marquee .track{display:flex;align-items:center;gap:70px;width:max-content;animation:marq 70s linear infinite}
+.marquee .wm{font:800 1.55rem Montserrat;letter-spacing:-.01em;color:#6f7d89;opacity:.65;white-space:nowrap}
+.marquee img{height:70px;width:auto;filter:grayscale(1);opacity:.65;transition:.3s}
+.marquee img:hover{filter:none;opacity:1}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* ============ CONTATO ============ */
+.contact .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:50px}
+.contact h2{font-size:clamp(1.9rem,3.4vw,2.7rem);margin:12px 0 18px}
+.contact .info{display:grid;gap:16px;margin:28px 0}
+.contact .info a,.contact .info div{display:flex;gap:14px;align-items:center;font-weight:500}
+.contact .info i{flex:0 0 46px;height:46px;border-radius:14px;background:var(--ice-l);display:grid;place-items:center;color:#1a7fb5;font-style:normal}
+.contact .info i svg{width:22px;height:22px}
+.contact .info small{display:block;color:var(--muted);font-weight:400;font-size:.8rem}
+form.quote{background:var(--ice-xl);border-radius:24px;padding:36px;display:grid;gap:14px;border:1px solid #e3eef6}
+form.quote h3{font-size:1.35rem;margin-bottom:4px}
+form.quote .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form.quote label{font-size:.8rem;font-weight:600;color:var(--muted);display:grid;gap:6px}
+form.quote input,form.quote select,form.quote textarea{font:inherit;font-size:.95rem;padding:.8em 1em;border-radius:12px;border:1.5px solid #d6e3ec;background:#fff;color:var(--ink);outline:none;transition:border-color .2s}
+form.quote input:focus,form.quote select:focus,form.quote textarea:focus{border-color:var(--ice)}
+form.quote textarea{min-height:100px;resize:vertical}
+.map{margin-top:10px;border-radius:20px;overflow:hidden;height:240px;border:1px solid #e3eef6}
+.map iframe{width:100%;height:100%;border:0;filter:saturate(.7)}
+
+/* ============ FOOTER ============ */
+footer{background:var(--navy);color:#a9bccb;padding:70px 0 28px;font-size:.9rem}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px}
+footer .flogo{background:#fff;border-radius:14px;padding:12px 16px;display:inline-block;margin-bottom:18px}
+footer .flogo img{height:46px}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:16px}
+footer ul{list-style:none;display:grid;gap:8px}
+footer a:hover{color:var(--ice)}
+footer .copy{border-top:1px solid rgba(255,255,255,.08);margin-top:50px;padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.8rem}
+
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.7);transition:transform .2s}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:32px;height:32px;fill:#fff}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:960px){
+  section{padding:80px 0}
+  header.nav nav{position:fixed;inset:78px 0 auto 0;background:#fff;flex-direction:column;padding:24px;gap:18px;border-bottom:1px solid #e8eef3;transform:translateY(-130%);transition:transform .35s;z-index:-1}
+  header.nav nav.open{transform:none}
+  .burger{display:block}
+  .about .wrap,.solution .wrap,.contact .wrap,.brand-panel.on{grid-template-columns:1fr}
+  .brand-panel{padding:30px}
+  .grid3,.news-grid{grid-template-columns:1fr 1fr}
+  footer .cols{grid-template-columns:1fr 1fr}
+  .topbar .addr{display:none}
+}
+@media (max-width:620px){
+  .grid3,.news-grid,footer .cols,.checks,form.quote .row{grid-template-columns:1fr}
+  .hero-stats{gap:28px}
+  #scene{aspect-ratio:auto;height:60vh}
+  .topbar{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}
+
+/* ============ NOTIFICAÇÃO DE AVALIAÇÕES GOOGLE ============ */
+.rv{position:fixed;left:22px;bottom:22px;z-index:70;width:min(360px,calc(100vw - 44px));background:#fff;border-radius:16px;box-shadow:0 24px 60px -18px rgba(8,24,40,.45),0 2px 8px rgba(8,24,40,.08);padding:16px 16px 14px;font-size:.88rem;transform:translateY(calc(100% + 40px));opacity:0;transition:transform .55s cubic-bezier(.2,.9,.25,1.1),opacity .4s;overflow:hidden}
+.rv.show{transform:none;opacity:1}
+.rv-h{display:flex;align-items:center;gap:11px;padding-right:22px}
+.rv-av{flex:0 0 40px;height:40px;border-radius:50%;background:var(--ice-l);color:#1a7fb5;display:grid;place-items:center;font:700 1rem Montserrat;overflow:hidden}
+.rv-av img{width:100%;height:100%;object-fit:cover}
+.rv-n{font-weight:600;color:var(--ink);line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rv-m{display:flex;align-items:center;gap:6px;font-size:.76rem;color:var(--muted)}
+.rv-st{color:#fbbc04;letter-spacing:1px;font-size:.85rem}
+.rv-t{margin:10px 0 10px;color:#3b4853;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.rv-f{display:flex;justify-content:space-between;align-items:center;font-size:.74rem;color:var(--muted);border-top:1px solid #eef2f5;padding-top:9px}
+.rv-f a{color:#1a73e8;font-weight:600}
+.rv-g{display:flex;align-items:center;gap:6px}
+.rv-g svg{width:16px;height:16px}
+.rv-x{position:absolute;top:10px;right:10px;width:26px;height:26px;border:0;background:none;border-radius:50%;cursor:pointer;color:#8a98a4;font-size:18px;line-height:1}
+.rv-x:hover{background:#f1f4f7}
+.rv-bar{position:absolute;left:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--ice),var(--green));width:0}
+.rv.show .rv-bar{animation:rvbar var(--rvdur,9s) linear forwards}
+@keyframes rvbar{from{width:100%}to{width:0}}
+@media (max-width:620px){.rv{left:12px;bottom:92px;width:calc(100vw - 24px)}}
+</style>
+</head>
+<body class="intro-on">
+
+<!-- ================= ABERTURA ================= -->
+<div id="intro" aria-hidden="true">
+  <div class="bgfade"></div>
+  <div id="scene">
+    <svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <linearGradient id="gWarm" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#ff8a3a"/><stop offset=".55" stop-color="#e0451c"/><stop offset="1" stop-color="#8c1f0e"/>
+        </linearGradient>
+        <linearGradient id="gCold" x1="1" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#bfe8fc"/><stop offset="1" stop-color="#3fa6e0"/>
+        </linearGradient>
+        <linearGradient id="gBody" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#eef3f6"/><stop offset="1" stop-color="#b9c6cf"/>
+        </linearGradient>
+        <linearGradient id="gCab" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#7e9676"/><stop offset="1" stop-color="#4d6046"/>
+        </linearGradient>
+        <radialGradient id="gHeat" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#ffb03a" stop-opacity=".55"/><stop offset="1" stop-color="#ff6a2b" stop-opacity="0"/>
+        </radialGradient>
+        <clipPath id="boxClip"><rect x="232" y="196" width="556" height="226" rx="6"/></clipPath>
+        <g id="flakeShape">
+          <path d="M0-9V9M-7.8-4.5L7.8 4.5M-7.8 4.5L7.8-4.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+        </g>
+      </defs>
+
+      <!-- sol / calor -->
+      <circle class="heat-glow" cx="1000" cy="110" r="260" fill="url(#gHeat)"/>
+
+      <!-- skyline (parallax) -->
+      <g opacity=".22" fill="#9fb3c2">
+        <g class="skyline">
+          <path d="M0 470V380h40v-40h30v60h50v-90h40v90h30v-50h60v50h40v-120h45v120h35v-70h50v70h40v-30h60v30h40v-100h30v100h50V380h40v90h40v-60h50v60h40v-130h40v130h30v-80h55v80h35v-40h60v40h40v-110h30v110h50v-70h40v70h40v-60h40v60h40v-140h40v140h40v-60h50v60h60v-90h40v90h40v-50h60v50h40v-120h45v120h35v-70h50v70h40v-30h60v30h40v-100h30v100h50V380h40v90z"/>
+        </g>
+      </g>
+
+      <!-- estrada -->
+      <rect x="-200" y="470" width="1600" height="140" fill="#11161b"/>
+      <rect x="-200" y="468" width="1600" height="4" fill="#2a333b"/>
+      <g class="road-dash" fill="#f1c84a" opacity=".8">
+        <rect x="-120" y="528" width="60" height="6" rx="3"/><rect x="0" y="528" width="60" height="6" rx="3"/><rect x="120" y="528" width="60" height="6" rx="3"/><rect x="240" y="528" width="60" height="6" rx="3"/><rect x="360" y="528" width="60" height="6" rx="3"/><rect x="480" y="528" width="60" height="6" rx="3"/><rect x="600" y="528" width="60" height="6" rx="3"/><rect x="720" y="528" width="60" height="6" rx="3"/><rect x="840" y="528" width="60" height="6" rx="3"/><rect x="960" y="528" width="60" height="6" rx="3"/><rect x="1080" y="528" width="60" height="6" rx="3"/><rect x="1200" y="528" width="60" height="6" rx="3"/><rect x="1320" y="528" width="60" height="6" rx="3"/>
+      </g>
+
+      <!-- AR QUENTE entrando na máquina (vento contra o caminhão) -->
+      <g class="hot">
+        <path d="M1180 205 C1120 190 1080 222 1020 208 S930 196 880 214" stroke="#ff7a2e" stroke-width="5"/>
+        <path d="M1190 232 C1130 220 1090 250 1030 236 S940 226 880 236" stroke="#ffb03a" stroke-width="4" style="animation-delay:-.4s"/>
+        <path d="M1170 258 C1110 246 1070 272 1010 260 S930 250 880 256" stroke="#ff5a22" stroke-width="5" style="animation-delay:-.75s"/>
+        <path d="M1195 182 C1140 170 1090 200 1040 186 S950 176 890 196" stroke="#ff9a40" stroke-width="3" style="animation-delay:-.2s"/>
+        <circle cx="1180" cy="220" r="4" fill="#ffb03a"/><circle cx="1160" cy="246" r="3" fill="#ff7a2e" style="animation-delay:-.5s"/><circle cx="1190" cy="196" r="3" fill="#ffd27a" style="animation-delay:-.9s"/><circle cx="1150" cy="266" r="4" fill="#ff5a22" style="animation-delay:-.3s"/>
+      </g>
+
+      <g class="truck">
+        <!-- sombra -->
+        <ellipse cx="610" cy="472" rx="440" ry="10" fill="#000" opacity=".45"/>
+
+        <!-- BAÚ (cutaway) -->
+        <rect x="222" y="186" width="576" height="246" rx="10" fill="url(#gBody)"/>
+        <g clip-path="url(#boxClip)">
+          <rect x="232" y="196" width="556" height="226" fill="url(#gWarm)"/>
+          <!-- ondas de calor dentro -->
+          <g opacity=".35" fill="none" stroke="#ffd2a6" stroke-width="3" stroke-linecap="round">
+            <path d="M300 400c10-20-10-30 0-50s-10-30 0-50"/><path d="M420 405c10-20-10-30 0-50s-10-30 0-50"/><path d="M540 400c10-20-10-30 0-50s-10-30 0-50"/><path d="M660 405c10-20-10-30 0-50s-10-30 0-50"/>
+          </g>
+          <!-- frente fria que varre da máquina para o fundo -->
+          <rect class="cold-fill" x="232" y="196" width="556" height="226" fill="url(#gCold)"/>
+          <!-- carga (paletes) -->
+          <g opacity=".9">
+            <rect x="262" y="330" width="90" height="88" rx="4" fill="#20303d" opacity=".55"/>
+            <rect x="362" y="350" width="90" height="68" rx="4" fill="#20303d" opacity=".55"/>
+            <rect x="462" y="318" width="90" height="100" rx="4" fill="#20303d" opacity=".55"/>
+            <rect x="562" y="344" width="90" height="74" rx="4" fill="#20303d" opacity=".55"/>
+          </g>
+          <!-- ar frio circulando -->
+          <g class="cold-air">
+            <path d="M780 222 C700 210 640 240 560 226 S420 212 300 236" stroke="#fff" stroke-width="4"/>
+            <path d="M780 246 C690 236 630 262 540 250 S400 240 280 262" stroke="#e6f6ff" stroke-width="3" style="animation-delay:-.5s"/>
+            <path d="M780 270 C700 262 650 290 570 278 S440 270 320 296" stroke="#ffffff" stroke-width="3" style="animation-delay:-.9s"/>
+          </g>
+          <g>
+            <use href="#flakeShape" class="flake" x="320" y="230"/>
+            <use href="#flakeShape" class="flake" x="440" y="210" style="animation-delay:-.8s"/>
+            <use href="#flakeShape" class="flake" x="560" y="240" style="animation-delay:-1.6s"/>
+            <use href="#flakeShape" class="flake" x="680" y="220" style="animation-delay:-2.2s"/>
+            <use href="#flakeShape" class="flake" x="380" y="270" style="animation-delay:-1.2s"/>
+            <use href="#flakeShape" class="flake" x="620" y="280" style="animation-delay:-.4s"/>
+          </g>
+        </g>
+        <!-- moldura do baú -->
+        <rect x="222" y="186" width="576" height="246" rx="10" fill="none" stroke="#d7e1e8" stroke-width="10"/>
+        <rect x="222" y="186" width="576" height="246" rx="10" fill="none" stroke="#8a9aa6" stroke-width="1.5"/>
+        <!-- chassi -->
+        <rect x="210" y="432" width="830" height="16" rx="4" fill="#1f262c"/>
+
+        <!-- MÁQUINA DE REFRIGERAÇÃO (frente do baú, sobre a cabine) -->
+        <g>
+          <rect x="798" y="196" width="80" height="92" rx="10" fill="#f5f8fa" stroke="#aebcc6" stroke-width="2"/>
+          <rect x="806" y="206" width="64" height="44" rx="6" fill="#26323c"/>
+          <g class="fan">
+            <circle cx="838" cy="228" r="17" fill="#3a4a56"/>
+            <path d="M838 228l0-15a7 7 0 0 1 8 8zM838 228l15 0a7 7 0 0 1-8 8zM838 228l0 15a7 7 0 0 1-8-8zM838 228l-15 0a7 7 0 0 1 8-8z" fill="#9fb3c2"/>
+          </g>
+          <rect x="806" y="256" width="64" height="24" rx="5" fill="#0b141b"/>
+          <text id="ledTemp" class="display-led" x="838" y="274" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="15" fill="#ff7a2e">+32°C</text>
+        </g>
+
+        <!-- CABINE -->
+        <path d="M812 300h120c30 0 52 14 68 46l26 52v42H812z" fill="url(#gCab)"/>
+        <path d="M842 316h86c20 0 32 10 42 30l14 28H842z" fill="#1a2a36" opacity=".85"/>
+        <path d="M852 322h70c14 0 24 8 31 22l8 16h-109z" fill="#6fa6c8" opacity=".35"/>
+        <rect x="1000" y="410" width="34" height="22" rx="4" fill="#d9dee2"/>
+        <circle cx="1022" cy="396" r="7" fill="#ffd76a"/>
+        <rect x="900" y="392" width="40" height="5" rx="2" fill="#2d3a33"/>
+
+        <!-- RODAS -->
+        <g>
+          <g class="wheel"><circle cx="330" cy="448" r="36" fill="#0b0f12"/><circle cx="330" cy="448" r="18" fill="#7f8d97"/><path d="M330 430v36M312 448h36M317 435l26 26M343 435l-26 26" stroke="#2b343a" stroke-width="4"/></g>
+          <g class="wheel"><circle cx="420" cy="448" r="36" fill="#0b0f12"/><circle cx="420" cy="448" r="18" fill="#7f8d97"/><path d="M420 430v36M402 448h36M407 435l26 26M433 435l-26 26" stroke="#2b343a" stroke-width="4"/></g>
+          <g class="wheel"><circle cx="930" cy="448" r="36" fill="#0b0f12"/><circle cx="930" cy="448" r="18" fill="#7f8d97"/><path d="M930 430v36M912 448h36M917 435l26 26M943 435l-26 26" stroke="#2b343a" stroke-width="4"/></g>
+        </g>
+      </g>
+
+      <!-- etiquetas -->
+      <g font-family="Montserrat" font-weight="700" font-size="13" letter-spacing="2">
+        <text class="lbl-hot heat-glow" x="1030" y="160" fill="#ffb03a" text-anchor="middle">AR QUENTE</text>
+      </g>
+    </svg>
+  </div>
+  <div class="caption"><span class="c1">Ar quente entra na máquina…</span><span class="c2">…e o seu baú fica na temperatura certa</span></div>
+  <div id="frost"></div>
+  <div id="introLogo"><img src="assets/logo.png" alt="Imera"><p>Soluções em Refrigeração</p></div>
+  <button class="skip" id="skipIntro">Pular abertura</button>
+</div>
+
+<!-- ================= TOPO ================= -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="ti">
+      <a href="tel:+551932452389">(19) 3245-2389</a>
+      <a href="https://wa.me/5519986101394" target="_blank" rel="noopener">(19) 9 8610-1394</a>
+      <a href="mailto:contato@imerarefrigeracao.com.br">contato@imerarefrigeracao.com.br</a>
+    </div>
+    <div class="addr">R. Saúde Azar Bittar, 45 · Parque Via Norte · Campinas-SP</div>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#home"><img src="assets/logo.png" alt="Imera Soluções em Refrigeração"></a>
+    <nav id="menu">
+      <a href="#sobre">Quem Somos</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#equipamentos">Equipamentos</a>
+      <a href="#novidades">Novidades</a>
+      <a href="#contato">Contato</a>
+      <a class="nav-tab" href="/bau-refrigerado"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M4.2 6.5l15.6 11M4.2 17.5l15.6-11M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5"/></svg>Baús Refrigerados</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <canvas class="snow" id="snow"></canvas>
+  <div class="wrap">
+    <span class="eyebrow ice">Controle de temperatura · Desde 2008</span>
+    <h1>Do calor da estrada ao <em>frio perfeito</em> no seu baú.</h1>
+    <p class="lead">Instalação, manutenção, peças e assistência técnica em refrigeração para transporte em Campinas-SP.</p>
+    <div class="ctas">
+      <a class="btn btn-ice" href="#contato">Solicitar orçamento →</a>
+      <a class="btn btn-ghost" href="#servicos">Conhecer os serviços</a>
+    </div>
+    <div class="hero-stats">
+      <div><b data-count="2008">2008</b><span>no mercado desde</span></div>
+      <div><b>−20°C</b><span>baús resfriados e congelados</span></div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 60c240-50 480-50 720-10s480 40 720-10v50H0z" fill="#fff"/></svg>
+</section>
+
+<!-- ================= MARCAS (faixa) ================= -->
+<section class="brands brands-strip" aria-label="Marcas atendidas">
+  <div class="marquee"><div class="track" id="track-top">
+    <img src="assets/marca-frigoking.png" alt="Frigo King"><img src="assets/marca-rodofrio.png" alt="Rodofrio"><img src="assets/marca-thermostar.png" alt="Thermostar"><img src="assets/marca-thermoking.png" alt="Thermo King"><img src="assets/marca-carrier.png" alt="Carrier Transicold"><img class="wide" src="assets/marca-frigocenter.png" alt="Frigocenter"><img class="wide" src="assets/marca-patagonia.png" alt="Refrigeração Patagônia"><img class="wide" src="assets/marca-hornburg.png" alt="HC Hornburg · Alaska"><img class="wide" src="assets/marca-thermotech.png" alt="Thermotech"><img class="wide" src="assets/marca-titon.png" alt="Titon"><span class="wm">Superfrigo</span><img src="assets/marca-ta.png" alt="TA Refrigeração"><span class="wm">Seltec</span><img class="wide" src="assets/marca-sanhua.svg" alt="Sanhua"><span class="wm">Full Gauge</span><img class="wide" src="assets/marca-everycontrol.png" alt="Every Control"><img src="assets/marca-coel.png" alt="Coel"><img class="wide" src="assets/marca-semikron.svg" alt="Semikron Danfoss"><img src="assets/marca-agraz.png" alt="Agraz">
+  </div></div>
+</section>
+
+<!-- ================= SOBRE ================= -->
+<section class="about" id="sobre">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Sobre nós</span>
+      <h2>Nossa história com o frio que viaja</h2>
+      <p>A Imera Soluções em Refrigeração está no mercado desde 2008 para atender às necessidades do mercado nacional no segmento de refrigeração para transporte. Trabalhamos dentro dos padrões tecnológicos e ecológicos, com foco na qualidade dos serviços e na satisfação constante dos nossos clientes, oferecendo peças e produtos de qualidade que não agridem o meio ambiente.</p>
+      <p>Somos representantes autorizados dos <b>principais fabricantes nacionais</b> e também atendemos <b>marcas de nome mundial</b>. Nossos serviços vão da instalação às manutenções corretivas e preventivas, essenciais para o desempenho do equipamento de refrigeração.</p>
+      <ul class="checks">
+        <li>Técnicos qualificados pelos fabricantes</li>
+        <li>Atendimento em garantia</li>
+        <li>Peças originais e de qualidade</li>
+        <li>Contratos de manutenção para frotas</li>
+      </ul>
+      <a class="btn btn-green" href="#contato">Falar com a Imera</a>
+    </div>
+    <div class="media reveal">
+      <img src="assets/hero-caminhoes.jpg" alt="Frota de caminhões estacionada" loading="lazy" style="filter:grayscale(1) contrast(1.05)">
+      <div class="badge"><b>+18 anos</b><span>de refrigeração para transporte</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVIÇOS ================= -->
+<section class="services" id="servicos">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">Conheça</span>
+      <h2>Nossos serviços</h2>
+      <p>Tudo o que o seu equipamento de refrigeração precisa, do primeiro parafuso à manutenção da frota inteira.</p>
+    </div>
+    <div class="grid3">
+      <div class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div><h3>Instalações</h3><p>Instalação de equipamentos de refrigeração em baús de vans, caminhões leves, médios e carretas, seguindo o padrão do fabricante.</p></div>
+      <div class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3>Revisões</h3><p>Revisões periódicas com checklist completo: gás, compressor, correias, ventiladores, filtros e controlador.</p></div>
+      <div class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 15h3"/></svg></div><h3>Contratos de manutenção</h3><p>Planos de manutenção preventiva para frotas, com agenda programada para o caminhão não parar na hora errada.</p></div>
+      <div class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Atendimento em garantia</h3><p>Assistência autorizada para atendimento em garantia dos equipamentos.</p></div>
+      <div class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></div><h3>Peças</h3><p>Peças e componentes para as principais marcas do mercado: compressores, ventiladores, controladores, correias e mais.</p></div>
+      <div class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5l-5 3-5-3M17 19l-5-3-5 3M2 12h20M5 7l3 5-3 5M19 7l-3 5 3 5"/></svg></div><h3>Assistência técnica</h3><p>Diagnóstico e manutenção corretiva com técnicos treinados pelos fabricantes, para o frio voltar rápido e sem retrabalho.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOLUÇÃO PERFEITA ================= -->
+<section class="solution">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow ice">A solução perfeita</span>
+      <h2>Assistência qualificada pelo fabricante</h2>
+      <p>A Imera oferece assistência técnica qualificada pelo fabricante para garantir a qualidade e o funcionamento perfeito do seu equipamento de refrigeração, para a sua carga chegar na temperatura certa.</p>
+      <a class="btn btn-ice" href="#contato">Realizar orçamento →</a>
+    </div>
+    <div class="unit-card reveal">
+      <div class="temp-pill"><i></i><span id="pillTemp">−18°C</span></div>
+      <img src="assets/equip-frigoking.jpg" alt="Equipamento de refrigeração Frigo King" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ================= EQUIPAMENTOS ================= -->
+<section id="equipamentos">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">Equipamentos</span>
+      <h2>Marcas que instalamos e atendemos</h2>
+      <p>Representante autorizada Frigo King, Thermostar, Rodofrio, Frigocenter, Patagônia, Alaska (HC Hornburg), Thermotech, Titon e Superfrigo, com assistência técnica e peças para as principais marcas nacionais e mundiais.</p>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-b="fk">Frigo King</button>
+      <button class="tab" data-b="rf">Rodofrio</button>
+      <button class="tab" data-b="ts">Thermostar</button>
+      <button class="tab" data-b="tk">Thermo King</button>
+      <button class="tab" data-b="ct">Carrier</button>
+      <button class="tab" data-b="fc">Frigocenter</button>
+      <button class="tab" data-b="pt">Patagônia</button>
+      <button class="tab" data-b="al">Alaska (HC Hornburg)</button>
+      <button class="tab" data-b="tt">Thermotech</button>
+      <button class="tab" data-b="ti">Titon</button>
+      <button class="tab" data-b="sf">Superfrigo</button>
+    </div>
+
+    <div class="brand-panel on" id="b-fk">
+      <div>
+        <span class="tagrep">Representante autorizado</span>
+        <img class="logo-b" src="assets/marca-frigoking.png" alt="Frigo King">
+        <h3>Frigo King</h3>
+        <p>Fabricante catarinense de equipamentos para baús refrigerados de vans, caminhões leves, médios e pesados, com versões para resfriados, congelados e farma. Todos os equipamentos conectam ao app Meu Frigo King para acompanhar a temperatura à distância.</p>
+      </div>
+      <div class="viewer" data-brand="Frigo King">
+        <div class="pic"><img class="vimg" src="assets/modelos/fk-sa1.webp" alt="Frigo King SA1" loading="lazy" decoding="async"><span class="vref">Imagem de referência do fabricante</span></div>
+        <div class="vcap"><b>Frigo King SA1</b><span>Compacto, para caminhões leves</span></div>
+        <div class="mlist" role="group" aria-label="Modelos Frigo King"><small>Toque em um modelo para ver a foto</small><button type="button" class="mbtn on" data-img="assets/modelos/fk-sa1.webp" data-cap="Compacto, para caminhões leves" aria-pressed="true">SA1</button><button type="button" class="mbtn" data-img="assets/modelos/fk-flex.webp" data-cap="Para vans e caminhões leves e médios" aria-pressed="false">Flex</button><button type="button" class="mbtn" data-img="assets/modelos/fk-eflex.webp" data-cap="100% elétrico, para baús de caminhões elétricos" aria-pressed="false">eFlex</button><button type="button" class="mbtn" data-img="assets/modelos/fk-titan.webp" data-cap="Motor diesel próprio, para caminhões" aria-pressed="false">Titan</button><button type="button" class="mbtn" data-img="assets/modelos/fk-apollo.webp" data-cap="Para transporte de carga congelada" aria-pressed="false">Apollo</button><button type="button" class="mbtn" data-img="assets/modelos/fk-zeus.webp" data-cap="Motor diesel próprio, para semirreboques" aria-pressed="false">Zeus</button></div>
+      </div>
+    </div>
+
+    <div class="brand-panel" id="b-rf">
+      <div>
+        <span class="tagrep">Representante autorizado</span>
+        <img class="logo-b" src="assets/marca-rodofrio.png" alt="Rodofrio">
+        <h3>Rodofrio</h3>
+        <p>Equipamentos de refrigeração para transporte frigorificado de alimentos, bebidas e medicamentos, de utilitários a carretas. A Rodofrio apresentou novidades na Fenatran 2026 focadas em eficiência operacional e controle de temperatura. Consulte a Imera para os modelos disponíveis.</p>
+      </div>
+      <div class="viewer" data-brand="Rodofrio">
+        <div class="pic"><img class="vimg" src="assets/modelos/rf-r300.webp" alt="Rodofrio R300" loading="lazy" decoding="async"><span class="vref">Imagem de referência do fabricante</span></div>
+        <div class="vcap"><b>Rodofrio R300</b><span>Leve e compacto, para utilitários · +12 °C a −10 °C</span></div>
+        <div class="mlist" role="group" aria-label="Modelos Rodofrio"><small>Toque em um modelo para ver a foto</small><button type="button" class="mbtn on" data-img="assets/modelos/rf-r300.webp" data-cap="Leve e compacto, para utilitários · +12 °C a −10 °C" aria-pressed="true">R300</button><button type="button" class="mbtn" data-img="assets/modelos/rf-r400.webp" data-cap="Vans, HRs e caminhões pequenos · 7.000 BTU/h" aria-pressed="false">R400</button><button type="button" class="mbtn" data-img="assets/modelos/rf-r440.webp" data-cap="Carrocerias pequenas e médias · 11.000 BTU/h" aria-pressed="false">R440</button><button type="button" class="mbtn" data-img="assets/modelos/rf-rsh2.webp" data-cap="Caminhões de pequeno e médio porte · 13.500 BTU/h" aria-pressed="false">RSH2</button><button type="button" class="mbtn" data-img="assets/modelos/rf-rsh4.webp" data-cap="Distribuição de resfriados e congelados · 13.500 BTU/h" aria-pressed="false">RSH4</button><button type="button" class="mbtn" data-img="assets/modelos/rf-r850.webp" data-cap="Motor diesel, para baús ¾ e toco · 19.000 BTU/h" aria-pressed="false">R850</button><button type="button" class="mbtn" data-img="assets/modelos/rf-r990.webp" data-cap="Motor diesel com modos AUTO e ECO · 22.000 BTU/h" aria-pressed="false">R990</button><button type="button" class="mbtn" data-img="assets/modelos/rf-r1090.webp" data-cap="Motor diesel, o mais potente da linha · 24.000 BTU/h" aria-pressed="false">R1090</button></div>
+      </div>
+    </div>
+
+    <div class="brand-panel" id="b-ts">
+      <div>
+        <span class="tagrep">Representante autorizado</span>
+        <img class="logo-b" src="assets/marca-thermostar.png" alt="Thermostar">
+        <h3>Thermostar</h3>
+        <p>Fabricante de Massaranduba-SC com linhas acopladas ao motor e elétricas para veículos urbanos e rodoviários, de caminhões pequenos a carrocerias grandes, com controlador digital na cabine.</p>
+      </div>
+      <div class="viewer" data-brand="Thermostar">
+        <div class="pic"><img class="vimg" src="assets/modelos/ts-tsa34.webp" alt="Thermostar TSA 34" loading="lazy" decoding="async"><span class="vref">Imagem de referência do fabricante</span></div>
+        <div class="vcap"><b>Thermostar TSA 34</b><span>Acoplado ao motor, para entregas urbanas · até −18 °C</span></div>
+        <div class="mlist" role="group" aria-label="Modelos Thermostar"><small>Toque em um modelo para ver a foto</small><button type="button" class="mbtn on" data-img="assets/modelos/ts-tsa34.webp" data-cap="Acoplado ao motor, para entregas urbanas · até −18 °C" aria-pressed="true">TSA 34</button><button type="button" class="mbtn" data-img="assets/modelos/ts-tsa64.webp" data-cap="Urbano e rodoviário, para congelados · até −20 °C" aria-pressed="false">TSA 64</button><button type="button" class="mbtn" data-img="assets/modelos/ts-tse64.webp" data-cap="Alta performance para logísticas exigentes · até −20 °C" aria-pressed="false">TSE 64</button><button type="button" class="mbtn" data-img="assets/modelos/ts-tse84.webp" data-cap="Mais ventilação, para carrocerias maiores · até −20 °C" aria-pressed="false">TSE 84</button><button type="button" class="mbtn" data-img="assets/modelos/ts-ets44.webp" data-cap="Linha Eco elétrica, veículos pequenos e médios · até −18 °C" aria-pressed="false">eTS 44</button><button type="button" class="mbtn" data-img="assets/modelos/ts-ts980.webp" data-cap="Motor diesel próprio e elétrico na tomada · até −25 °C" aria-pressed="false">TS 980</button></div>
+      </div>
+    </div>
+
+    <div class="brand-panel" id="b-tk">
+      <div>
+        <span class="tagrep alt">Assistência e peças</span>
+        <img class="logo-b" src="assets/marca-thermoking.png" alt="Thermo King">
+        <h3>Thermo King</h3>
+        <p>Marca mundial com equipamentos para caminhões e semirreboques, de unidades diesel a opções com standby elétrico. Atendemos manutenção preventiva, corretiva e peças.</p>
+      </div>
+      <div class="viewer" data-brand="Thermo King">
+        <div class="pic"><img class="vimg" src="assets/modelos/tk-v500x.webp" alt="Thermo King V-500X" loading="lazy" decoding="async"><span class="vref">Imagem de referência do fabricante</span></div>
+        <div class="vcap"><b>Thermo King V-500X</b><span>Série Vx, acionada pelo motor do veículo · 5,5 kW</span></div>
+        <div class="mlist" role="group" aria-label="Modelos Thermo King"><small>Toque em um modelo para ver a foto</small><button type="button" class="mbtn on" data-img="assets/modelos/tk-v500x.webp" data-cap="Série Vx, acionada pelo motor do veículo · 5,5 kW" aria-pressed="true">V-500X</button><button type="button" class="mbtn" data-img="assets/modelos/tk-ev580.webp" data-cap="Acionamento direto, para caminhões" aria-pressed="false">EV-580</button><button type="button" class="mbtn" data-img="assets/modelos/tk-t880e.webp" data-cap="Linha T, unidade diesel para caminhões" aria-pressed="false">T-880E</button><button type="button" class="mbtn" data-img="assets/modelos/tk-a500.webp" data-cap="Advancer, para carretas com temperatura única" aria-pressed="false">A-500</button><button type="button" class="mbtn" data-img="assets/modelos/tk-l1880.webp" data-cap="Carretas multitemperatura · lançamento Fenatran 2026" aria-pressed="false">Legend L-1880</button></div>
+      </div>
+    </div>
+
+    <div class="brand-panel" id="b-ct">
+      <div>
+        <span class="tagrep alt">Assistência e peças</span>
+        <img class="logo-b" src="assets/marca-carrier.png" alt="Carrier Transicold">
+        <h3>Carrier Transicold</h3>
+        <p>Equipamentos para vans, caminhões e carretas, mono e multitemperatura, incluindo a arquitetura totalmente elétrica da linha Vector. Atendemos manutenção e peças.</p>
+      </div>
+      <div class="viewer" data-brand="Carrier">
+        <div class="pic"><img class="vimg" src="assets/modelos/ct-citimax.webp" alt="Carrier Citimax" loading="lazy" decoding="async"><span class="vref">Imagem de referência do fabricante</span></div>
+        <div class="vcap"><b>Carrier Citimax</b><span>Acionamento direto, para vans e caminhões leves</span></div>
+        <div class="mlist" role="group" aria-label="Modelos Carrier"><small>Toque em um modelo para ver a foto</small><button type="button" class="mbtn on" data-img="assets/modelos/ct-citimax.webp" data-cap="Acionamento direto, para vans e caminhões leves" aria-pressed="true">Citimax</button><button type="button" class="mbtn" data-img="assets/modelos/ct-xarios.webp" data-cap="Unidade de teto com acionamento direto" aria-pressed="false">Xarios</button><button type="button" class="mbtn" data-img="assets/modelos/ct-supra.webp" data-cap="Unidade diesel para caminhões, mono temperatura" aria-pressed="false">Supra</button><button type="button" class="mbtn" data-img="assets/modelos/ct-v8500.webp" data-cap="Carretas, mono temperatura, arquitetura elétrica" aria-pressed="false">Vector 8500</button><button type="button" class="mbtn" data-img="assets/modelos/ct-he19.webp" data-cap="Carretas, mono temperatura, alta eficiência" aria-pressed="false">Vector HE 19</button><button type="button" class="mbtn" data-img="assets/modelos/ct-v8600.webp" data-cap="Carretas multitemperatura" aria-pressed="false">Vector 8600MT</button></div>
+      </div>
+    </div>
+
+    <div class="brand-panel" id="b-fc">
+      <div>
+        <span class="tagrep">Representante autorizado</span>
+        <img class="logo-b" src="assets/marca-frigocenter.png" alt="Frigocenter">
+        <h3>Frigocenter · linha Samurai</h3>
+        <p>Indústria de refrigeração paulista que incorporou a linha Samurai de equipamentos para transporte: unidades a bateria, acopladas ao motor, com stand-by elétrico e a diesel, de pequenos furgões a caminhões truck. Atendemos manutenção e peças.</p>
+      </div>
+      <div class="viewer vsmall" data-brand="Samurai">
+        <div class="pic"><img class="vimg" src="assets/modelos/sm-frosty800.webp" alt="Samurai Frosty 800" loading="lazy" decoding="async"><span class="vref">Imagem de referência do fabricante</span></div>
+        <div class="vcap"><b>Samurai Frosty 800</b><span>A bateria, para Fiorino, Doblò e Kangoo · até −10 °C</span></div>
+        <div class="mlist" role="group" aria-label="Modelos Samurai"><small>Toque em um modelo para ver a foto</small><button type="button" class="mbtn on" data-img="assets/modelos/sm-frosty800.webp" data-cap="A bateria, para Fiorino, Doblò e Kangoo · até −10 °C" aria-pressed="true">Frosty 800</button><button type="button" class="mbtn" data-img="assets/modelos/sm-sf04ad.webp" data-cap="Acoplado ao motor, para furgões · até −10 °C" aria-pressed="false">SF 04 AD</button><button type="button" class="mbtn" data-img="assets/modelos/sm-sb14ad.webp" data-cap="Acoplado ao motor, para baús de até 5,5 m · até −10 °C" aria-pressed="false">SB 14 AD</button><button type="button" class="mbtn" data-img="assets/modelos/sm-sb55adplus.webp" data-cap="Acoplado ao motor, para furgões longos · até −18 °C" aria-pressed="false">SB 55 AD Plus</button><button type="button" class="mbtn" data-img="assets/modelos/sm-sb56aedplus.webp" data-cap="Acoplado e stand-by na tomada, baús de até 7,5 m · até −18 °C" aria-pressed="false">SB 56 AED Plus</button><button type="button" class="mbtn" data-img="assets/modelos/sm-forza3.webp" data-cap="Diesel e elétrico, para caminhões toco e truck" aria-pressed="false">Forza 3</button></div>
+      </div>
+    </div>
+
+    <div class="brand-panel" id="b-pt">
+      <div>
+        <span class="tagrep">Representante autorizado</span>
+        <img class="logo-b" src="assets/marca-patagonia.png" alt="Refrigeração Patagônia">
+        <h3>Patagônia</h3>
+        <p>Equipamentos de refrigeração acoplados, acoplados e elétricos e sistemas de placas eutéticas montados pela Refrigeração Patagônia, de São Paulo, em Fiorinos, vans e baús. Atendemos manutenção e peças.</p>
+      </div>
+      <div class="consult">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M4.9 7l14.2 10M19.1 7 4.9 17M9.5 3.5 12 6l2.5-2.5M9.5 20.5 12 18l2.5 2.5"/></svg>
+        <b>Modelos sob consulta</b>
+        <p>Informe o modelo do seu equipamento Patagônia e a Imera indica a manutenção e as peças certas para ele.</p>
+        <a class="btn btn-green" href="https://wa.me/5519986101394?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Imera%20e%20preciso%20de%20atendimento%20para%20um%20equipamento%20Patagônia." target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="brand-panel" id="b-al">
+      <div>
+        <span class="tagrep">Representante autorizado</span>
+        <img class="logo-b" src="assets/marca-hornburg.png" alt="HC Hornburg">
+        <h3>Alaska · HC Hornburg</h3>
+        <p>Equipamento exclusivo da HC Hornburg, fabricante catarinense de carrocerias frigoríficas. Lançado na Fenatran 2019, tem 12 versões dimensionadas pelo tamanho do baú, para resfriados e congelados, com gás R134a ou R404A e sistema 12 V ou 24 V. Atendemos manutenção e peças.</p>
+      </div>
+      <div class="viewer" data-brand="Alaska">
+        <div class="pic"><img class="vimg" src="assets/modelos/hc-alaska.webp" alt="Alaska Acoplado (A)" loading="lazy" decoding="async"><span class="vref">Imagem de referência do fabricante</span></div>
+        <div class="vcap"><b>Alaska Acoplado (A)</b><span>Acoplado ao motor do veículo · resfriados e congelados</span></div>
+        <div class="mlist" role="group" aria-label="Modelos Alaska"><small>Toque em um modelo para ver a foto</small><button type="button" class="mbtn on" data-img="assets/modelos/hc-alaska.webp" data-cap="Acoplado ao motor do veículo · resfriados e congelados" aria-pressed="true">Acoplado (A)</button><button type="button" class="mbtn" data-img="assets/modelos/hc-alaska.webp" data-cap="Também funciona na tomada 220 V ou 380 V trifásica com o veículo parado" aria-pressed="false">Acoplado e elétrico (AE)</button></div>
+      </div>
+    </div>
+
+    <div class="brand-panel" id="b-tt">
+      <div>
+        <span class="tagrep">Representante autorizado</span>
+        <img class="logo-b" src="assets/marca-thermotech.png" alt="Thermotech">
+        <h3>Thermotech</h3>
+        <p>Fabricante paranaense de equipamentos para transporte de resfriados e congelados, com unidades acopladas ao motor, elétricas e semi-herméticas, de Fiorinos e vans a baús de médio porte. Atendemos manutenção e peças.</p>
+      </div>
+      <div class="viewer" data-brand="Thermotech">
+        <div class="pic"><img class="vimg" src="assets/modelos/tt-ttr30.webp" alt="Thermotech TTR-30" loading="lazy" decoding="async"><span class="vref">Imagem de referência do fabricante</span></div>
+        <div class="vcap"><b>Thermotech TTR-30</b><span>Leve e compacto, para Fiorino, Strada, vans e HR · furgões até 3,5 m</span></div>
+        <div class="mlist" role="group" aria-label="Modelos Thermotech"><small>Toque em um modelo para ver a foto</small><button type="button" class="mbtn on" data-img="assets/modelos/tt-ttr30.webp" data-cap="Leve e compacto, para Fiorino, Strada, vans e HR · furgões até 3,5 m" aria-pressed="true">TTR-30</button><button type="button" class="mbtn" data-img="assets/modelos/tt-ttr50.webp" data-cap="Para Fiorino, vans, HR e Bongo · furgões até 4 m" aria-pressed="false">TTR-50</button><button type="button" class="mbtn" data-img="assets/modelos/tt-ttr44.webp" data-cap="Versões acoplada, elétrica ou acoplada e elétrica, para furgões frigoríficos" aria-pressed="false">TTR-44</button><button type="button" class="mbtn" data-img="assets/modelos/tt-ttr100.webp" data-cap="Acoplado ao motor, para baús de pequeno e médio porte" aria-pressed="false">TTR-100</button><button type="button" class="mbtn" data-img="assets/modelos/tt-neosh1.webp" data-cap="Nova linha Neo, compressor semi-hermético Bitzer ou Bock no modo elétrico" aria-pressed="false">Neo SH1</button><button type="button" class="mbtn" data-img="assets/modelos/tt-neosh2.webp" data-cap="Semi-hermético, para operar mais tempo ligado na tomada" aria-pressed="false">Neo SH2</button></div>
+      </div>
+    </div>
+
+    <div class="brand-panel" id="b-ti">
+      <div>
+        <span class="tagrep">Representante autorizado</span>
+        <img class="logo-b" src="assets/marca-titon.png" alt="Titon">
+        <h3>Titon</h3>
+        <p>Fabricante de Pato Branco-PR com equipamentos acoplados e elétricos e unidades diesel para baús de até 8,5 m, com controle de temperatura na cabine e degelo a gás quente. Atendemos manutenção e peças.</p>
+      </div>
+      <div class="viewer" data-brand="Titon">
+        <div class="pic"><img class="vimg" src="assets/modelos/ti-tta80.webp" alt="Titon TTA 80" loading="lazy" decoding="async"><span class="vref">Imagem de referência do fabricante</span></div>
+        <div class="vcap"><b>Titon TTA 80</b><span>Acoplado e elétrico, baús de até 3 m · 15 °C a −10 °C</span></div>
+        <div class="mlist" role="group" aria-label="Modelos Titon"><small>Toque em um modelo para ver a foto</small><button type="button" class="mbtn on" data-img="assets/modelos/ti-tta80.webp" data-cap="Acoplado e elétrico, baús de até 3 m · 15 °C a −10 °C" aria-pressed="true">TTA 80</button><button type="button" class="mbtn" data-img="assets/modelos/ti-tta100.webp" data-cap="Acoplado e elétrico, baús de até 5 m · 15 °C a −10 °C" aria-pressed="false">TTA 100</button><button type="button" class="mbtn" data-img="assets/modelos/ti-tta110.webp" data-cap="Acoplado e elétrico, baús de até 5 m · 10 °C a −18 °C" aria-pressed="false">TTA 110</button><button type="button" class="mbtn" data-img="assets/modelos/ti-tta130.webp" data-cap="Acoplado e elétrico, baús de até 6,5 m · 10 °C a −18 °C" aria-pressed="false">TTA 130</button><button type="button" class="mbtn" data-img="assets/modelos/ti-tta140.webp" data-cap="Acoplado e elétrico, baús de até 6,5 m · 10 °C a −20 °C" aria-pressed="false">TTA 140</button><button type="button" class="mbtn" data-img="assets/modelos/ti-ttd160.webp" data-cap="Diesel Yanmar e elétrico, baús de até 8,5 m · 10 °C a −25 °C" aria-pressed="false">TTD 160</button></div>
+      </div>
+    </div>
+
+    <div class="brand-panel" id="b-sf">
+      <div>
+        <span class="tagrep">Representante autorizado</span>
+        <h3>Superfrigo</h3>
+        <p>Atendemos manutenção preventiva e corretiva, revisão e peças para equipamentos Superfrigo instalados em vans, furgões e baús.</p>
+      </div>
+      <div class="consult">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M4.9 7l14.2 10M19.1 7 4.9 17M9.5 3.5 12 6l2.5-2.5M9.5 20.5 12 18l2.5 2.5"/></svg>
+        <b>Modelos sob consulta</b>
+        <p>Informe o modelo do seu equipamento Superfrigo e a Imera indica a manutenção e as peças certas para ele.</p>
+        <a class="btn btn-green" href="https://wa.me/5519986101394?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Imera%20e%20preciso%20de%20atendimento%20para%20um%20equipamento%20Superfrigo." target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= NOVIDADES ================= -->
+<section class="news" id="novidades">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow ice">Novidades do mercado</span>
+      <h2>Lançamentos das marcas que atendemos</h2>
+      <p>A refrigeração de transporte está ficando mais econômica e mais elétrica. Veja os equipamentos novos e fale com a Imera sobre instalação e manutenção.</p>
+    </div>
+    <div class="news-grid">
+
+      <article class="nc reveal">
+        <div class="top"><span class="brand">Thermo King</span><span class="new">Fenatran 2026</span></div>
+        <div class="ill"><img src="assets/novidades/tk-legend-l1880.jpg" alt="Unidade Thermo King Legend L-1880 no estande da Fenatran 2026" loading="lazy"></div>
+        <h3>Legend L-1880</h3>
+        <p class="use">Para semirreboques</p>
+        <ul><li>Economia de combustível de 20% a 50%, conforme a operação</li><li>Cerca de 6 toneladas de CO₂ a menos por ano, por equipamento</li><li>Telemetria de temperatura e localização</li></ul>
+        <p class="when">Apresentada na Fenatran, nov/2026</p>
+      </article>
+
+      <article class="nc reveal">
+        <div class="top"><span class="brand">Thermo King</span><span class="new">2026</span></div>
+        <div class="ill"><img src="assets/novidades/tk-t880e.jpg" alt="Thermo King T-880E instalado em caminhão baú" loading="lazy"></div>
+        <h3>T-880E</h3>
+        <p class="use">Caminhões de perecíveis</p>
+        <ul><li>Até 10.200 W a 0 °C e 5.500 W a −20 °C</li><li>Troca automática entre diesel e standby elétrico</li><li>Até 15% de economia de combustível</li><li>Troca de óleo a cada 2.000 h ou 24 meses</li></ul>
+        <p class="when">Lançamento: mar/2026</p>
+      </article>
+
+      <article class="nc reveal">
+        <div class="top"><span class="brand">Frigo King</span><span class="new e">Elétrico</span></div>
+        <div class="ill"><img src="assets/novidades/fk-eflex-light.jpg" alt="Frigo King eFlex Light instalado em caminhão elétrico JAC" loading="lazy"></div>
+        <h3>eFlex Light</h3>
+        <p class="use">Vans e caminhões leves elétricos (ePTO)</p>
+        <ul><li>Opera na tomada ePTO de 400 a 700 V do veículo</li><li>Arquitetura interna de 48 V, pensada para autonomia</li><li>Para medicamentos, alimentos, flores e laboratório</li><li>Temperatura ajustada à distância pelo app Meu Frigo King</li></ul>
+        <p class="when">Lançamento: dez/2025</p>
+      </article>
+
+      <article class="nc reveal">
+        <div class="top"><span class="brand">Thermostar</span><span class="new">Linha Star</span></div>
+        <div class="ill"><img src="assets/novidades/ts-tse84.jpg" alt="Equipamento Thermostar TSE 84" loading="lazy"></div>
+        <h3>TSE 84</h3>
+        <p class="use">Carrocerias maiores · acoplado e elétrico</p>
+        <ul><li>Resfriamento até −20 °C</li><li>Seleção automática 220/380 V trifásico</li><li>2 ventiladores no condensador e 3 no evaporador</li><li>Compressor semi-hermético e aletas anticorrosão</li></ul>
+        <p class="when">Mais potência de ventilação e recuperação rápida do frio</p>
+      </article>
+
+      <article class="nc reveal">
+        <div class="top"><span class="brand">Thermostar</span><span class="new e">Linha Eco</span></div>
+        <div class="ill"><img src="assets/novidades/ts-ets44.jpg" alt="Equipamento Thermostar eTS 44" loading="lazy"></div>
+        <h3>eTS 44</h3>
+        <p class="use">Caminhões pequenos e médios · urbano e rodoviário</p>
+        <ul><li>Resfriamento até −18 °C, ideal para congelados</li><li>Módulo de bateria e alimentação 220/380 V</li><li>Evaporador slim fixado no teto, mais espaço de carga</li></ul>
+        <p class="when">Linha Eco: acoplado e elétrico</p>
+      </article>
+
+      <article class="nc reveal">
+        <div class="top"><span class="brand">Carrier Transicold</span><span class="new e">100% elétrico</span></div>
+        <div class="ill"><img src="assets/novidades/carrier-vector-ecool.jpg" alt="Unidade Carrier Transicold Vector eCool" loading="lazy"></div>
+        <h3>Vector eCool</h3>
+        <p class="use">Semirreboques · frotas</p>
+        <ul><li>Refrigeração 100% elétrica, sem motor diesel</li><li>Baseada na arquitetura elétrica da linha Vector</li><li>Menos ruído e emissões na distribuição</li></ul>
+        <p class="when">Destaque da Carrier Transicold Brasil</p>
+      </article>
+
+    </div>
+    <p class="note">Informações técnicas e imagens divulgadas pelos fabricantes e pela imprensa especializada. Disponibilidade e especificações sujeitas a confirmação.</p>
+    <div class="cta"><a class="btn btn-ice" href="#contato">Quero saber qual é o ideal para o meu baú →</a></div>
+  </div>
+</section>
+
+<!-- ================= MARCAS ================= -->
+<section class="brands" id="pecas">
+  <div class="wrap brands-head reveal">
+    <span class="eyebrow">Trabalhamos com as melhores marcas</span>
+    <h2>Peças de reposição originais</h2>
+    <p>Além dos equipamentos, temos reposição de peças das marcas Seltec, Sanhua, Full Gauge, Every Control, Coel, Semikron e Agraz: compressores, válvulas, controladores de temperatura e componentes elétricos para manter o seu baú na temperatura certa.</p>
+  </div>
+  <div class="marquee"><div class="track" id="track">
+    <img src="assets/marca-frigoking.png" alt="Frigo King"><img src="assets/marca-rodofrio.png" alt="Rodofrio"><img src="assets/marca-thermostar.png" alt="Thermostar"><img src="assets/marca-thermoking.png" alt="Thermo King"><img src="assets/marca-carrier.png" alt="Carrier Transicold"><img class="wide" src="assets/marca-frigocenter.png" alt="Frigocenter"><img class="wide" src="assets/marca-patagonia.png" alt="Refrigeração Patagônia"><img class="wide" src="assets/marca-hornburg.png" alt="HC Hornburg · Alaska"><img class="wide" src="assets/marca-thermotech.png" alt="Thermotech"><img class="wide" src="assets/marca-titon.png" alt="Titon"><span class="wm">Superfrigo</span><img src="assets/marca-ta.png" alt="TA Refrigeração"><span class="wm">Seltec</span><img class="wide" src="assets/marca-sanhua.svg" alt="Sanhua"><span class="wm">Full Gauge</span><img class="wide" src="assets/marca-everycontrol.png" alt="Every Control"><img src="assets/marca-coel.png" alt="Coel"><img class="wide" src="assets/marca-semikron.svg" alt="Semikron Danfoss"><img src="assets/marca-agraz.png" alt="Agraz">
+  </div></div>
+</section>
+
+<!-- ================= CONTATO ================= -->
+<section class="contact" id="contato">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Fale conosco</span>
+      <h2>Vamos deixar o seu baú na temperatura certa?</h2>
+      <p style="color:var(--muted)">Peça um orçamento de instalação, manutenção ou peças. Respondemos pelo WhatsApp.</p>
+      <div class="info">
+        <a href="tel:+551932452389"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></i><span>(19) 3245-2389<small>Telefone</small></span></a>
+        <a href="https://wa.me/5519986101394" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.2 24l6.4-1.7A11.8 11.8 0 0 0 20.5 3.5z"/></svg></i><span>(19) 9 8610-1394<small>WhatsApp</small></span></a>
+        <a href="mailto:contato@imerarefrigeracao.com.br"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg></i><span>contato@imerarefrigeracao.com.br<small>E-mail</small></span></a>
+        <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></i><span>R. Saúde Azar Bittar, 45<small>Parque Via Norte, Campinas-SP · CEP 13065-082</small></span></div>
+        <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span>Segunda a sexta, 07:30 às 17:30<small>Sábado e domingo fechado</small></span></div>
+      </div>
+      <div class="map"><iframe loading="lazy" title="Mapa Imera" src="https://www.google.com/maps?q=R.+Sa%C3%BAde+Azar+Bittar,+45+-+Parque+Via+Norte,+Campinas+-+SP&output=embed"></iframe></div>
+    </div>
+    <form class="quote reveal" id="quote">
+      <h3>Solicitar orçamento</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required placeholder="Seu nome"></label>
+        <label>Empresa<input name="empresa" placeholder="Opcional"></label>
+      </div>
+      <div class="row">
+        <label>Serviço
+          <select name="servico">
+            <option>Instalação de equipamento</option><option>Revisão / manutenção preventiva</option><option>Manutenção corretiva</option><option>Contrato de manutenção para frota</option><option>Atendimento em garantia</option><option>Peças</option>
+          </select>
+        </label>
+        <label>Marca do equipamento
+          <select name="marca">
+            <option>Frigo King</option><option>Rodofrio</option><option>Thermostar</option><option>Thermo King</option><option>Carrier Transicold</option><option>Frigocenter (Samurai)</option><option>Patagônia</option><option>Alaska (HC Hornburg)</option><option>Thermotech</option><option>Titon</option><option>Superfrigo</option><option>TA Refrigeração</option><option>Outra marca</option><option>Ainda não tenho / não sei</option>
+          </select>
+        </label>
+      </div>
+      <label>Veículo<input name="veiculo" placeholder="Ex.: VW Delivery 11.180, baú 6 m"></label>
+      <label>Mensagem<textarea name="msg" placeholder="Conte o que você precisa"></textarea></label>
+      <button class="btn btn-green" type="submit" style="justify-content:center">Enviar pelo WhatsApp →</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="flogo"><img src="assets/logo.png" alt="Imera"></div>
+        <p>Soluções em refrigeração para transporte desde 2008. Instalação, manutenção, peças e assistência técnica em Campinas-SP.</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/imerarefrigeracao/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/imerarefrigeracao" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Imera+Solu%C3%A7%C3%B5es+em+Refrigera%C3%A7%C3%A3o+Campinas" target="_blank" rel="noopener" aria-label="Google"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Acesso rápido</h4><ul><li><a href="#home">Home</a></li><li><a href="#sobre">Quem Somos</a></li><li><a href="#servicos">Serviços</a></li><li><a href="/bau-refrigerado">Baús Refrigerados</a></li><li><a href="#novidades">Novidades</a></li><li><a href="#contato">Contato</a></li></ul></div>
+      <div><h4>Equipamentos</h4><ul><li><a href="#equipamentos" data-go="fk">Frigo King</a></li><li><a href="#equipamentos" data-go="rf">Rodofrio</a></li><li><a href="#equipamentos" data-go="ts">Thermostar</a></li><li><a href="#equipamentos" data-go="tk">Thermo King</a></li><li><a href="#equipamentos" data-go="ct">Carrier</a></li><li><a href="#equipamentos" data-go="fc">Frigocenter</a></li><li><a href="#equipamentos" data-go="pt">Patagônia</a></li><li><a href="#equipamentos" data-go="al">Alaska</a></li><li><a href="#equipamentos" data-go="tt">Thermotech</a></li><li><a href="#equipamentos" data-go="ti">Titon</a></li><li><a href="#equipamentos" data-go="sf">Superfrigo</a></li></ul></div>
+      <div><h4>Fale conosco</h4><ul><li><a href="tel:+551932452389">(19) 3245-2389</a></li><li><a href="https://wa.me/5519986101394">(19) 9 8610-1394</a></li><li><a href="mailto:contato@imerarefrigeracao.com.br">contato@imerarefrigeracao.com.br</a></li><li>R. Saúde Azar Bittar, 45<br>Parque Via Norte, Campinas-SP<br>CEP 13065-082</li><li>Seg a sex · 07:30 às 17:30</li></ul></div>
+    </div>
+    <div class="copy"><span>© <span id="yr">2026</span> Imera Soluções em Refrigeração. Todos os direitos reservados.</span><span>Refrigeração para transporte · Campinas-SP</span></div>
+  </div>
+</footer>
+
+<!-- Notificação de avaliações do Google -->
+<div class="rv" id="rv" role="status" aria-live="polite" hidden>
+  <button class="rv-x" id="rvX" aria-label="Fechar avaliações">×</button>
+  <div class="rv-h">
+    <div class="rv-av" id="rvAv"></div>
+    <div style="min-width:0"><div class="rv-n" id="rvN"></div><div class="rv-m"><span class="rv-st" id="rvSt"></span><span id="rvW"></span></div></div>
+  </div>
+  <p class="rv-t" id="rvT"></p>
+  <div class="rv-f">
+    <span class="rv-g"><svg viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><span id="rvSum">Avaliação no Google</span></span>
+    <a id="rvL" href="#" target="_blank" rel="noopener">Ver no Google</a>
+  </div>
+  <div class="rv-bar"></div>
+</div>
+
+<a class="wa" href="https://wa.me/5519986101394?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Imera%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.2 24l6.4-1.7A11.8 11.8 0 0 0 20.5 3.5z"/></svg></a>
+
+<script>
+/* ---------- ABERTURA ---------- */
+(function(){
+  const intro=document.getElementById('intro'), scene=document.getElementById('scene'), led=document.getElementById('ledTemp');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let timers=[], finished=false;
+  const at=(ms,fn)=>timers.push(setTimeout(fn,ms));
+  function finish(){
+    if(finished) return; finished=true; timers.forEach(clearTimeout);
+    intro.classList.add('done'); document.body.classList.remove('intro-on');
+    setTimeout(()=>intro.remove(),1000);
+    dispatchEvent(new Event('introdone'));
+  }
+  document.getElementById('skipIntro').onclick=finish;
+  if(reduce || new URLSearchParams(location.search).has('semintro')){ intro.remove(); document.body.classList.remove('intro-on'); window.__introSkipped=true; return; }
+
+  function tempTo(from,to,dur){
+    const t0=performance.now();
+    (function step(t){
+      const k=Math.max(0,Math.min(1,(t-t0)/dur)), e=1-Math.pow(1-k,3), v=Math.round(from+(to-from)*e);
+      led.textContent=(v>0?'+':v<0?'−':'')+Math.abs(v)+'°C';
+      led.setAttribute('fill', v>15?'#ff7a2e':v>0?'#ffd76a':'#60BFF3');
+      if(k<1 && !finished) requestAnimationFrame(step);
+    })(t0);
+  }
+  const dbg=new URLSearchParams(location.search).get('frame');
+  if(dbg){ intro.querySelectorAll('*').forEach(el=>el.style.transition='none'); intro.style.transition='none';
+    scene.classList.add('s-hot');
+    if(dbg!=='hot'){scene.classList.add('s-cold');intro.classList.add('cool');led.textContent='−18°C';led.setAttribute('fill','#60BFF3');}
+    if(dbg==='frost'){intro.classList.add('frost');}
+    return; }
+  at(300, ()=>scene.classList.add('s-hot'));
+  at(2000,()=>{scene.classList.add('s-cold'); intro.classList.add('cool'); tempTo(32,-18,2600);});
+  at(5200,()=>{
+    // frost nasce da máquina de refrigeração
+    const r=scene.getBoundingClientRect(), svg=scene.querySelector('svg').getBoundingClientRect();
+    const sx=svg.width/1200, sy=svg.height/600, s=Math.min(sx,sy);
+    const ox=svg.left+(svg.width-1200*s)/2, oy=svg.top+(svg.height-600*s)/2;
+    intro.style.setProperty('--fx',(ox+838*s)+'px'); intro.style.setProperty('--fy',(oy+240*s)+'px');
+    intro.classList.add('frost');
+  });
+  at(7600, finish);
+})();
+
+/* ---------- NEVE NO HERO ---------- */
+(function(){
+  const c=document.getElementById('snow'), x=c.getContext('2d'); let w,h,f=[];
+  function size(){w=c.width=c.offsetWidth;h=c.height=c.offsetHeight;f=Array.from({length:Math.round(w/14)},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*2+.6,s:Math.random()*.6+.2,d:Math.random()*.6-.3}))}
+  size(); addEventListener('resize',size);
+  (function loop(){x.clearRect(0,0,w,h);x.fillStyle='rgba(220,240,255,.75)';
+    for(const p of f){p.y+=p.s;p.x+=p.d;if(p.y>h){p.y=-5;p.x=Math.random()*w}x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}
+    requestAnimationFrame(loop)})();
+})();
+
+/* ---------- MENU ---------- */
+const menu=document.getElementById('menu');
+document.getElementById('burger').onclick=()=>menu.classList.toggle('open');
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>menu.classList.remove('open'));
+
+/* ---------- ABAS DE MARCAS ---------- */
+function showBrand(b){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.b===b));
+  document.querySelectorAll('.brand-panel').forEach(p=>p.classList.toggle('on',p.id==='b-'+b));
+}
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>showBrand(t.dataset.b));
+document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>showBrand(a.dataset.go)));
+/* troca a foto do modelo */
+document.querySelectorAll('.viewer').forEach(v=>{
+  const img=v.querySelector('.vimg'), capB=v.querySelector('.vcap b'), capS=v.querySelector('.vcap span');
+  const brand=v.dataset.brand;
+  const pre=()=>v.querySelectorAll('.mbtn').forEach(b=>{new Image().src=b.dataset.img});
+  v.addEventListener('pointerenter',pre,{once:true});v.addEventListener('focusin',pre,{once:true});
+  v.querySelectorAll('.mbtn').forEach(b=>{
+    b.onclick=()=>{
+      v.querySelectorAll('.mbtn').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});
+      img.classList.add('out');
+      setTimeout(()=>{img.src=b.dataset.img;img.alt=brand+' '+b.textContent;capB.textContent=brand+' '+b.textContent;capS.textContent=b.dataset.cap;img.classList.remove('out')},180);
+    };
+  });
+});
+
+/* ---------- MARQUEE (duplica) ---------- */
+document.querySelectorAll('.marquee .track').forEach(tr=>{tr.innerHTML+=tr.innerHTML});
+
+/* ---------- REVEAL ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* ---------- TEMPERATURA OSCILANDO ---------- */
+const pill=document.getElementById('pillTemp');
+setInterval(()=>{const v=-18+Math.round(Math.random()*2-1);pill.textContent='−'+Math.abs(v)+'°C'},2500);
+
+/* ---------- ORÇAMENTO -> WHATSAPP ---------- */
+document.getElementById('quote').addEventListener('submit',e=>{
+  e.preventDefault(); const d=new FormData(e.target);
+  const txt=`Olá, Imera! Vim pelo site e gostaria de um orçamento.
+
+*Nome:* ${d.get('nome')}
+*Empresa:* ${d.get('empresa')||'-'}
+*Serviço:* ${d.get('servico')}
+*Marca:* ${d.get('marca')}
+*Veículo:* ${d.get('veiculo')||'-'}
+*Mensagem:* ${d.get('msg')||'-'}`;
+  window.open('https://wa.me/5519986101394?text='+encodeURIComponent(txt),'_blank');
+});
+document.getElementById('yr').textContent=new Date().getFullYear();
+/* ---------- AVALIAÇÕES DO GOOGLE (notificação) ---------- */
+(function(){
+  const CFG={primeira:6000, intervalo:30000, duracao:9000}; // ms
+  const el=document.getElementById('rv'); if(!el) return;
+  const $=id=>document.getElementById(id);
+  const qs=new URLSearchParams(location.search);
+  let list=[], meta={}, i=0, timer=null, hideT=null;
+  if(sessionStorage.getItem('rvOff')) return;
+  el.style.setProperty('--rvdur',CFG.duracao+'ms');
+
+  function stars(n){n=Math.round(n);return '★★★★★'.slice(0,n)+'☆☆☆☆☆'.slice(0,5-n)}
+  function esc(t){const d=document.createElement('div');d.textContent=t;return d.innerHTML}
+  function show(){
+    if(document.hidden||!list.length) return;
+    const r=list[i++%list.length];
+    $('rvN').textContent=r.author; $('rvSt').textContent=stars(r.rating); $('rvW').textContent=r.when;
+    $('rvT').textContent='“'+r.text+'”';
+    $('rvAv').innerHTML=r.photo?'<img src="'+esc(r.photo)+'" alt="" referrerpolicy="no-referrer">':esc(r.author.trim().charAt(0).toUpperCase());
+    $('rvL').href=r.authorUrl||meta.mapsUrl||'#';
+    $('rvSum').textContent=meta.rating&&meta.total?(String(meta.rating).replace('.',',')+' ★ · '+meta.total+' avaliações no Google'):'Avaliação no Google';
+    el.hidden=false; el.classList.remove('show'); void el.offsetWidth; el.classList.add('show');
+    clearTimeout(hideT); hideT=setTimeout(()=>el.classList.remove('show'),CFG.duracao);
+  }
+  function start(){ if(timer) return; setTimeout(()=>{show(); timer=setInterval(show,CFG.intervalo)},CFG.primeira) }
+  el.addEventListener('mouseenter',()=>clearTimeout(hideT));
+  el.addEventListener('mouseleave',()=>{hideT=setTimeout(()=>el.classList.remove('show'),3000)});
+  $('rvX').onclick=()=>{el.classList.remove('show');clearInterval(timer);sessionStorage.setItem('rvOff',1)};
+
+  function go(data){
+    if(!data||!data.reviews||!data.reviews.length) return; // sem avaliações: nada aparece
+    list=data.reviews; meta=data;
+    if(window.__introSkipped||!document.getElementById('intro')) start(); else addEventListener('introdone',start,{once:true});
+  }
+  // ?demoreviews = só para pré-visualizar o visual localmente (conteúdo fictício, nunca vai ao ar sem o parâmetro)
+  if(qs.has('demoreviews')){
+    CFG.primeira=1500; CFG.intervalo=+qs.get('demoreviews')||8000; CFG.duracao=Math.min(CFG.duracao,CFG.intervalo-1000);
+    el.style.setProperty('--rvdur',CFG.duracao+'ms');
+    return go({rating:5,total:0,reviews:[
+      {author:'Exemplo de cliente',rating:5,when:'há 2 dias',text:'EXEMPLO — aqui aparece o texto real da avaliação deixada no Google da Imera.'},
+      {author:'Outro exemplo',rating:5,when:'há 1 semana',text:'EXEMPLO — segunda avaliação, a notificação vai alternando entre as mais recentes.'}]});
+  }
+  fetch('/api/reviews').then(r=>r.ok?r.json():null).then(go).catch(()=>{});
+})();
+</script>
+</body>
+</html>
